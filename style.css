@@ -1,0 +1,73 @@
+div{
+    background-color: aqua;
+width: 50px;
+height: 50px;
+animation : box infinite 150s 0.1s ;
+margin-top: 500px;
+}
+@keyframes box{
+25%{
+    margin-left: 300px;
+    rotate: 1000deg;
+}
+25%{
+    margin-left: 600px;
+     rotate: 1000deg;
+}
+25%{
+    margin-left: 900px;
+     rotate: 1000deg;
+}
+25%{
+    margin-left: 1200px;
+     rotate: 360deg;
+}
+25%{
+    margin-left: 1500px;
+     rotate: 2000deg;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
